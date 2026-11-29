@@ -1,7 +1,7 @@
-
+﻿
 > iiot-blockchain-abac@2.0.0 bench:scale
 > hardhat run scripts/bench_scale.ts --network localhost
 
 Benchmark: N=200 device registrations, M=1000 checkAccess calls
-Registration time: 4.314 s, throughput: 46.36 dev/s
-checkAccess time: 4.467 s, throughput: 223.86 checks/s
+Registration time: 3.422 s, throughput: 58.45 dev/s
+checkAccess time: 4.938 s, throughput: 202.51 checks/s

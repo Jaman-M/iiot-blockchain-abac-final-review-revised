@@ -1,4 +1,3 @@
-# IIoT Blockchain ABAC Prototype — 
 # Blockchain-Assisted Authentication and Access Control for IIoT
 
 This repository implements the authentication, authorization, audit, and
@@ -51,7 +50,7 @@ evidence; they are not a formal protocol proof.
 From Windows PowerShell:
 
 ```powershell
-cd "D:\research project-2\iiot-blockchain-abac-revised-v2\python"
+cd python
 py -m venv .venv
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
 .\.venv\Scripts\Activate.ps1
@@ -133,7 +132,7 @@ performance.
 ## 3. Smart-contract build and tests
 
 ```cmd
-cd /d "D:\research project-2\iiot-blockchain-abac-revised-v2\hardhat"
+cd hardhat
 npm ci
 npm run build
 npm test
@@ -146,7 +145,7 @@ Expected test result: `15 passing`.
 Keep the Hardhat node open in Terminal 1:
 
 ```cmd
-cd /d "D:\research project-2\iiot-blockchain-abac-revised-v2\hardhat"
+cd hardhat
 npm run node
 ```
 
@@ -154,7 +153,7 @@ In Terminal 2, deploy a fresh contract before any benchmark that registers
 fixed identifiers:
 
 ```cmd
-cd /d "D:\research project-2\iiot-blockchain-abac-revised-v2\hardhat"
+cd hardhat
 npm run deploy
 set "CONTRACT_ADDRESS=PASTE_DEPLOYED_ADDRESS"
 npm run bench:gas > gas-results-v2.txt 2>&1

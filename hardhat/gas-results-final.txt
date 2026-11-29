@@ -1,0 +1,10 @@
+
+> iiot-blockchain-abac@2.0.0 bench:gas
+> hardhat run scripts/bench_gas.ts --network localhost
+
+Contract: 0x5FbDB2315678afecb367f032d93F642f64180aa3
+registerDevice gasUsed: 211167
+registerResource gasUsed: 120484
+checkAccess estimated gas: 42409 (view call normally costs 0)
+logAudit gasUsed: 65120
+setDeviceStatus(false) gasUsed: 40017

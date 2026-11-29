@@ -4,12 +4,14 @@ This revision addresses the five final-review points while preserving the
 paper's stated threat model and avoiding production-network performance
 claims.
 
-## 1. Property comparison
+## 1. Mechanism-level comparison
 
-The paper now applies four consistent criteria to BP-AKAA, BlendCAC, token
-access control, SC-PDAC, and the proposed design. A reported partial mechanism
-is distinguished from a complete cross-stage binding, and unreported
-properties are marked `NR`.
+The paper now compares BP-AKAA, BlendCAC, token access control, SC-PDAC, and
+the proposed design across primary focus, authentication/request context,
+authorization and enforcement, and revocation/audit. The table reports each
+prior scheme's documented strengths before identifying the distinct
+cross-stage execution boundary of the proposed design; it does not treat an
+unreported property as a negative result.
 
 ## 2. Pair-policy semantics
 

@@ -1,4 +1,4 @@
-# Reviewer-revision V2 validation record
+# Final review validation record
 
 ## Functional and security validation
 
@@ -28,18 +28,19 @@
 - retained traced memory per access: 2,409.42 bytes
 - off-chain concurrency experiment: five runs at 1, 5, 10, 25, and
   50 workers, with 200 requests per level and zero recorded failures
-- local-chain scalability: five submitted baseline runs with
-  200 registrations and 1,000 access checks
-- gas and persistent-storage measurements: retained from the submitted
-  contract baseline because the Solidity contract and audit calldata
-  interface were unchanged
+- local-chain scalability: five final-contract runs with 200 registrations
+  and 1,000 access checks; registration throughput mean 48.462 devices/s
+  (median 57.050, sample SD 14.001) and access-check throughput mean
+  181.458 checks/s (median 200.360, sample SD 49.601)
+- final-contract gas and persistent storage: set-pair-policy 59,207 gas and
+  32 bytes; other reported operations were unchanged
 - energy estimation and energy-result claims: excluded by design
 
-The reviewer-targeted revision changes the signed token, off-chain audit
-record, and resource-enforcement path. Therefore, the latency, communication,
-CPU, memory, and off-chain concurrency measurements were regenerated. The
-unchanged smart contract retains its submitted gas, storage, and local-chain
-measurement record.
+The final review revision adds explicit pair-policy validation and fail-closed
+disablement to the Solidity contract. Gas, storage, and local-chain scalability
+were therefore remeasured on the final contract. The Python implementation was
+unchanged in this final step, so its previously regenerated latency,
+communication, CPU, memory, and off-chain concurrency records remain current.
 
 ## Interpretation constraints
 

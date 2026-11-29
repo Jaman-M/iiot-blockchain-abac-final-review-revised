@@ -1,0 +1,3 @@
+Benchmark: N=200 device registrations, M=1000 checkAccess calls
+Registration time: 6.574 s, throughput: 30.42 dev/s
+checkAccess time: 10.704 s, throughput: 93.42 checks/s

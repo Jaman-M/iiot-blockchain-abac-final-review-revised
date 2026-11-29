@@ -1,4 +1,5 @@
-# IIoT Blockchain ABAC Prototype — Reviewer-Revision V2
+# IIoT Blockchain ABAC Prototype — 
+# Blockchain-Assisted Authentication and Access Control for IIoT
 
 This repository implements the authentication, authorization, audit, and
 revocation protocol evaluated in Sections IV–VI of the accompanying paper.

@@ -1,0 +1,36 @@
+# Secrets / environment
+.env
+*.env
+config.env
+python/config.env
+
+# Python virtual environment
+.venv/
+python/.venv/
+python/.test-venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Node.js dependencies
+node_modules/
+hardhat/node_modules/
+
+# Hardhat generated files
+hardhat/artifacts/
+hardhat/cache/
+hardhat/typechain-types/
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary / log files
+*.log
+*.tmp

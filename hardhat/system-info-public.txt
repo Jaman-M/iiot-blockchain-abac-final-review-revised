@@ -1,0 +1,15 @@
+OS Name:                   Microsoft Windows 10 Pro
+OS Version:                10.0.19045 N/A Build 19045
+System Type:               x64-based PC
+Processor(s):              1 Processor(s) Installed.
+Total Physical Memory:     12,108 MB
+Node.js Version            v22.17.1
+npm Version                10.9.2
+Python                     3.13.7
+
+Name                                     NumberOfCores NumberOfLogicalProcessors
+----                                     ------------- -------------------------
+Intel(R) Core(TM) i5-6200U CPU @ 2.30GHz             2                         4
+
+
+

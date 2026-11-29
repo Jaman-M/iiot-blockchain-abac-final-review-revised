@@ -1,0 +1,6 @@
+metric,samples,batch_size,mean_cpu_ms_per_operation,median_cpu_ms_per_operation,sd_cpu_ms_per_operation,p95_cpu_ms_per_operation,min_cpu_ms_per_operation,max_cpu_ms_per_operation,clock
+full_handshake,20,1000,1.31171875,1.296875,0.11464904166600876,1.4664062500000001,1.15625,1.71875,thread_time_ns
+protected_request_encrypt_decrypt,20,1000,0.0359375,0.03125,0.0135078863417284,0.0625,0.015625,0.0625,thread_time_ns
+authorization_and_resource,20,1000,1.11484375,1.265625,0.48317378111289755,1.72265625,0.328125,1.796875,thread_time_ns
+audit_create_verify,20,1000,0.03125,0.03125,0.007169241683455055,0.046875,0.015625,0.046875,thread_time_ns
+complete_end_to_end_access,20,1000,4.25625,4.21875,0.5143250159572968,5.096875,3.40625,5.15625,thread_time_ns

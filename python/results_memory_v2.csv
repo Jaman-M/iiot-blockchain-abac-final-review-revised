@@ -1,0 +1,2 @@
+rounds,elapsed_s,python_current_bytes,python_peak_bytes,bytes_retained_per_access,scope
+1000,4.490074200090021,2409420,2412188,2409.42,Complete protocol with retained replay and audit state; Python allocations measured by tracemalloc; excludes interpreter and native cryptographic-library memory

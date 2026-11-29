@@ -1,0 +1,6 @@
+operation,gas_used,new_nonzero_slots,changed_existing_slots,added_persistent_bytes,scope
+registerDevice,211167,8,1,256,Device record with 65-byte public key
+registerResource,120484,4,1,128,Resource ABAC record
+setPairPolicy,59133,1,1,32,Packed device-resource policy
+logAudit,65120,1,0,32,Audit replay-prevention state; full audit is emitted as an event
+setDeviceStatus(false),40017,0,3,0,"Updates active state, revocation version, and policy version"

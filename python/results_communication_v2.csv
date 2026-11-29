@@ -1,0 +1,13 @@
+metric,direction,n,mean_bytes,median_bytes,p95_bytes,min_bytes,max_bytes
+device_hello,Device-to-Gateway,500,186,186.0,186,186,186
+gateway_response,Gateway-to-Device,500,204.06,204.0,205,203,205
+device_finish,Device-to-Gateway,500,95.01,95.0,96,93,96
+gateway_finish,Gateway-to-Device,500,20,20.0,20,20,20
+handshake_total,Bidirectional,500,505.07,505.0,507,502,507
+encrypted_access_request,Device-to-Gateway,500,245,245.0,245,245,245
+authorization_token,Gateway-to-Resource,500,589.01,589.0,590,587,590
+audit_record,Gateway-to-Off-chain-store,500,505,505.0,505,505,505
+audit_hash_anchor,Anchored-hash payload,500,32,32.0,32,32,32
+audit_transaction_calldata,Gateway-to-Blockchain,500,324,324.0,324,324,324
+access_exchange_total,Combined,500,1663.01,1663.0,1664,1661,1664
+protocol_total,Combined,500,2168.08,2168.0,2170,2165,2171

@@ -1,0 +1,5 @@
+metric,unit,runs,mean,median,sd,min,max
+registration_time,s,5,6.3674,4.654,3.5996132847849087,4.153,12.666
+registration_throughput,devices/s,5,37.268,42.97,13.349388375502452,15.79,48.16
+check_access_time,s,5,4.39,4.401,0.14243946082459008,4.182,4.561
+check_access_throughput,checks/s,5,227.984,227.22,7.4843924269108175,219.25,239.12

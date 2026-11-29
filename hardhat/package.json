@@ -1,0 +1,20 @@
+{
+  "name": "iiot-blockchain-abac",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "build": "hardhat compile",
+    "node": "hardhat node",
+    "deploy": "hardhat run scripts/deploy.ts --network localhost",
+    "test": "hardhat test",
+    "bench:gas": "hardhat run scripts/bench_gas.ts --network localhost",
+    "bench:receipt": "hardhat run scripts/bench_receipt_latency.ts",
+    "bench:scale": "hardhat run scripts/bench_scale.ts --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4"
+  }
+}
